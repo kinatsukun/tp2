@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+    <header style="display: flex; align-items: center; justify-content: space-between; padding: 10px; background-color: #f0f0f0;">
+         <a href="index.html" href="#"><img src="\logo.jpg.png" alt="logo" height="70px"></a>
+    <nav>
+        <ul style="list-style: none; display: flex; gap: 30px; margin: 10; padding: 10;" >
+            <li><a href="index.html">accueil</a></li>
+            <li><a href="ajouter_etudiant.html"> ajouter un étudiant</a></li>
+            <li><a href="etudiants.html ">liste des étudiants</a></li>
+    </ul>
+    </nav>
+    </header>
+    <h1 style="text-align:center;margin:100px">Ajouter un étudiant</h1>
+    <div style="display: flex; justify-content: center; margin-top: 20px">
+        <form >
+             <div style="margin:10px"> <input type="text" name="nom"  placeholder="Nom" required style="padding: 10px; font-size: 16px;" ><br>
+             </div>
+             <div style="margin:10px"><input type="text" name="prenom" placeholder="Prénom" required style="padding: 10px; font-size: 16px;"><br>
+             </div>
+             <div style="margin:10px"><input type="age" name="age" placeholder="age" required style="padding: 10px; font-size: 16px;"><br>
+             </div>
+                <div style="margin:10px;size:30px"><select name="classe">
+                <option value="classe1">GI</option>
+                <option value="classe2">GP</option>
+                <option value="classe3">GESE</option>
+            </select></div><br>
+             <div style="margin:10px"><select name="date inscription">
+                <option value="classe1">2024</option>
+                <option value="classe2">2025</option>
+                <option value="classe3">2026</option>
+            </select></div><br>
+
+            <button type="submit" style="padding: 10px; font-size: 16px; background-color: #007BFF; color: white; border: none; cursor: pointer;">Ajouter</button>
+        </form></div>
+    </body>
+</html>
